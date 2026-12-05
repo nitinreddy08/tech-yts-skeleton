@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:10:20.570Z",
+  "generated_at": "2026-12-05T03:44:15.285Z",
   "stores": {
     "amazon": {
       "status": "idle",
@@ -7,7 +7,7 @@
       "ok": 0,
       "failed": {},
       "last_ok_at": null,
-      "checked_at": "2026-12-04T11:10:20.570Z",
+      "checked_at": "2026-12-05T03:44:15.285Z",
       "failures": []
     },
     "flipkart": {
@@ -16,7 +16,7 @@
       "ok": 0,
       "failed": {},
       "last_ok_at": null,
-      "checked_at": "2026-12-04T11:10:20.570Z",
+      "checked_at": "2026-12-05T03:44:15.285Z",
       "failures": []
     },
     "generic": {
@@ -25,7 +25,7 @@
       "ok": 0,
       "failed": {},
       "last_ok_at": null,
-      "checked_at": "2026-12-04T11:10:20.570Z",
+      "checked_at": "2026-12-05T03:44:15.285Z",
       "failures": []
     }
   }
